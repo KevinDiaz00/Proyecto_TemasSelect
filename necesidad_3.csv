@@ -1,0 +1,49 @@
+KevinDiaz00,Necesidad 3,inicial,1,¿Qué país genera mayores ingresos por ventas?,,United Kingdom,1,ninguno
+KevinDiaz00,Necesidad 3,inicial,2,¿Cuál es el país con mayor total de ventas en la tabla ventas?,,United Kingdom,1,ninguno
+KevinDiaz00,Necesidad 3,inicial,3,uestra el país que acumula más dinero vendido,,United Kingdom,1,ninguno
+KevinDiaz00,Necesidad 3,inicial,4,¿Qué país tiene la suma más alta de Quantity multiplicado por Price?,,United Kingdom,1,ninguno
+KevinDiaz00,Necesidad 3,inicial,5,Identifica el país líder en facturación dentro de la base de datos,,"Execution failed on sql 'SELECT Country
+FROM ventas
+ORDER BY SUM(Quantity * Price) DESC
+LIMIT 1;': (pymysql.err.OperationalError) (3029, 'Expression #1 of ORDER BY contains aggregate function and applies to the result of a non-aggregated query')
+[SQL: SELECT Country
+FROM ventas
+ORDER BY SUM(Quantity * Price) DESC
+LIMIT 1;]
+(Background on this error at: https://sqlalche.me/e/21/e3q8)",0,ninguno
+KevinDiaz00,Necesidad 3,inicial,6,¿Cuál es el país con mayor importe total de ventas?,,United Kingdom,1,ninguno
+KevinDiaz00,Necesidad 3,inicial,7,Dame el país que registra el mayor volumen monetario de ventas,,United Kingdom,1,ninguno
+KevinDiaz00,Necesidad 3,inicial,8,¿Qué país encabeza los ingresos totales en la tabla ventas?,,United Kingdom,1,ninguno
+KevinDiaz00,Necesidad 3,inicial,9,Muestra el país con el mayor monto vendido acumulado,,United Kingdom,1,ninguno
+KevinDiaz00,Necesidad 3,inicial,10,¿Cuál es el país que más ingresos aporta en ventas?,,United Kingdom,1,ninguno
+KevinDiaz00,Necesidad 3,few-shot,1,¿Qué país genera mayores ingresos por ventas?,,United Kingdom,1,aplicando few-shot
+KevinDiaz00,Necesidad 3,few-shot,2,¿Cuál es el país con mayor total de ventas en la tabla ventas?,,United Kingdom,1,aplicando few-shot
+KevinDiaz00,Necesidad 3,few-shot,3,¿Qué país tiene la suma más alta de Quantity multiplicado por Price?,,United Kingdom,1,aplicando few-shot
+KevinDiaz00,Necesidad 3,few-shot,4,Identifica el país líder en facturación dentro de la base de datos,,United Kingdom,1,aplicando few-shot
+KevinDiaz00,Necesidad 3,few-shot,5,¿Cuál es el país con mayor importe total de ventas?,,United Kingdom,1,aplicando few-shot
+KevinDiaz00,Necesidad 3,few-shot,6,Dame el país que registra el mayor volumen monetario de ventas,,United Kingdom,1,aplicando few-shot
+KevinDiaz00,Necesidad 3,few-shot,7,¿Qué país encabeza los ingresos totales en la tabla ventas?,,United Kingdom,1,aplicando few-shot
+KevinDiaz00,Necesidad 3,few-shot,8,Muestra el país con el mayor monto vendido acumulado,,United Kingdom,1,aplicando few-shot
+KevinDiaz00,Necesidad 3,few-shot,9,"¿Cuál es el país que más ingresos aporta en ventas?
+",,United Kingdom,1,aplicando few-shot
+KevinDiaz00,Necesidad 3,few-shot,10,Muestra el país que acumula más dinero vendido,,United Kingdom,1,aplicando few-shot
+KevinDiaz00,Necesidad 3,rag,1,,,,,
+KevinDiaz00,Necesidad 3,rag,2,,,,,
+KevinDiaz00,Necesidad 3,rag,3,,,,,
+KevinDiaz00,Necesidad 3,rag,4,,,,,
+KevinDiaz00,Necesidad 3,rag,5,,,,,
+KevinDiaz00,Necesidad 3,rag,6,,,,,
+KevinDiaz00,Necesidad 3,rag,7,,,,,
+KevinDiaz00,Necesidad 3,rag,8,,,,,
+KevinDiaz00,Necesidad 3,rag,9,,,,,
+KevinDiaz00,Necesidad 3,rag,10,,,,,
+KevinDiaz00,Necesidad 3,harness,1,,,,,
+KevinDiaz00,Necesidad 3,harness,2,,,,,
+KevinDiaz00,Necesidad 3,harness,3,,,,,
+KevinDiaz00,Necesidad 3,harness,4,,,,,
+KevinDiaz00,Necesidad 3,harness,5,,,,,
+KevinDiaz00,Necesidad 3,harness,6,,,,,
+KevinDiaz00,Necesidad 3,harness,7,,,,,
+KevinDiaz00,Necesidad 3,harness,8,,,,,
+KevinDiaz00,Necesidad 3,harness,9,,,,,
+KevinDiaz00,Necesidad 3,harness,10,,,,,

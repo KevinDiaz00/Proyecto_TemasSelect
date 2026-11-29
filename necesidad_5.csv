@@ -1,0 +1,54 @@
+KevinDiaz00,Necesidad 5,inicial,1,¿Cuántas ventas canceladas o devoluciones hay en la tabla ventas?,,0,1,ninguno
+KevinDiaz00,Necesidad 5,inicial,2,Muestra el total de registros con devoluciones o cantidades negativas en ventas,,10624,1,ninguno
+KevinDiaz00,Necesidad 5,inicial,3,¿Cuál es el monto total de las ventas canceladas o devueltas?,,unsupported format character ''' (0x27) at index 88,0,ninguno
+KevinDiaz00,Necesidad 5,inicial,4,Calcula la suma de Quantity * Price para las operaciones canceladas o devueltas,,unsupported format character ''' (0x27) at index 84,0,ninguno
+KevinDiaz00,Necesidad 5,inicial,5,¿Cuántas facturas canceladas se registran en la tabla ventas?,,unsupported format character ''' (0x27) at index 52,0,ninguno
+KevinDiaz00,Necesidad 5,inicial,6,Dame el total de unidades devueltas o con cantidad negativa,,-484531.0,1,ninguno
+KevinDiaz00,Necesidad 5,inicial,7,¿Qué impacto monetario tienen las devoluciones y cancelaciones en ventas?,,"Execution failed on sql 'SELECT 
+  SUM((Quantity * Price) * -1) AS Total_Cancellation_ Revenue
+FROM 
+  ventas
+WHERE 
+  InvoiceDate <= STR_TO_DATE('31/12/2022', '%d/%m/%y') 
+  AND (Description LIKE '%Cancelado%' OR Description LIKE '%Devuelto%')': (pymysql.err.ProgrammingError) %d format: a real number is required, not dict
+[SQL: SELECT 
+  SUM((Quantity * Price) * -1) AS Total_Cancellation_ Revenue
+FROM 
+  ventas
+WHERE 
+  InvoiceDate <= STR_TO_DATE('31/12/2022', '%d/%m/%y') 
+  AND (Description LIKE '%Cancelado%' OR Description LIKE '%Devuelto%')]
+(Background on this error at: https://sqlalche.me/e/21/f405)",0,ninguno
+KevinDiaz00,Necesidad 5,inicial,8,Muestra el número de transacciones de devolución o cancelación,,unsupported format character ''' (0x27) at index 82,0,ninguno
+KevinDiaz00,Necesidad 5,inicial,9,¿Cuánto suman en dinero las devoluciones registradas en la tabla ventas?,,unsupported format character ''' (0x27) at index 85,0,ninguno
+KevinDiaz00,Necesidad 5,inicial,10,Identifica el total de operaciones canceladas o devueltas en la base de datos,,unsupported format character ''' (0x27) at index 81,0,ninguno
+KevinDiaz00,Necesidad 5,few-shot,1,¿Cuántas ventas canceladas o devoluciones hay en la tabla ventas?,,10624,1,aplicando few-shot
+KevinDiaz00,Necesidad 5,few-shot,2,Muestra el total de registros con devoluciones o cantidades negativas en ventas,,10624,1,aplicando few-shot
+KevinDiaz00,Necesidad 5,few-shot,3,¿Cuál es el monto total de las ventas canceladas o devueltas?,,-896812.4899999994,1,aplicando few-shot
+KevinDiaz00,Necesidad 5,few-shot,4,Calcula la suma de Quantity * Price para las operaciones canceladas o devueltas,,-896812.4899999994,1,aplicando few-shot
+KevinDiaz00,Necesidad 5,few-shot,5,¿Cuántas facturas canceladas se registran en la tabla ventas?,,10624,1,aplicando few-shot
+KevinDiaz00,Necesidad 5,few-shot,6,Dame el total de unidades devueltas o con cantidad negativa,,10624,1,aplicando few-shot
+KevinDiaz00,Necesidad 5,few-shot,7,¿Qué impacto monetario tienen las devoluciones y cancelaciones en ventas?,,896812.4899999994,1,aplicando few-shot
+KevinDiaz00,Necesidad 5,few-shot,8,Muestra el número de transacciones de devolución o cancelación,,10624,1,aplicando few-shot
+KevinDiaz00,Necesidad 5,few-shot,9,¿Cuánto suman en dinero las devoluciones registradas en la tabla ventas?,,-896812.4899999994,1,aplicando few-shot
+KevinDiaz00,Necesidad 5,few-shot,10,Identifica el total de operaciones canceladas o devueltas en la base de datos.,,10624,1,aplicando few-shot
+KevinDiaz00,Necesidad 5,rag,1,,,,,
+KevinDiaz00,Necesidad 5,rag,2,,,,,
+KevinDiaz00,Necesidad 5,rag,3,,,,,
+KevinDiaz00,Necesidad 5,rag,4,,,,,
+KevinDiaz00,Necesidad 5,rag,5,,,,,
+KevinDiaz00,Necesidad 5,rag,6,,,,,
+KevinDiaz00,Necesidad 5,rag,7,,,,,
+KevinDiaz00,Necesidad 5,rag,8,,,,,
+KevinDiaz00,Necesidad 5,rag,9,,,,,
+KevinDiaz00,Necesidad 5,rag,10,,,,,
+KevinDiaz00,Necesidad 5,harness,1,,,,,
+KevinDiaz00,Necesidad 5,harness,2,,,,,
+KevinDiaz00,Necesidad 5,harness,3,,,,,
+KevinDiaz00,Necesidad 5,harness,4,,,,,
+KevinDiaz00,Necesidad 5,harness,5,,,,,
+KevinDiaz00,Necesidad 5,harness,6,,,,,
+KevinDiaz00,Necesidad 5,harness,7,,,,,
+KevinDiaz00,Necesidad 5,harness,8,,,,,
+KevinDiaz00,Necesidad 5,harness,9,,,,,
+KevinDiaz00,Necesidad 5,harness,10,,,,,

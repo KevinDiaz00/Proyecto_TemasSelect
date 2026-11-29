@@ -1,0 +1,5 @@
+N° Prueba,Pregunta,SQL Generado
+1,¿Cuál es el total de ventas registradas en toda la base de datos?,SELECT SUM(Quantity * Price) AS Total_Ventas
+2,¿Cuál es la suma total de las ventas de todos los productos?,"SELECT SUM(Quantity * Price) AS Total_Ventas
+FROM ventas;"
+3,¿Cuánto dinero se ha recaudado en total por todas las transacciones?,SELECT SUM(Quantity * Price) AS TotalRevenue
