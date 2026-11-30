@@ -61,13 +61,13 @@ Esta consulta selecciona solo las facturas con cantidad positiva (no hay devoluc
 KevinDiaz00,Necesidad 3,rag,8,¿Qué país encabeza los ingresos totales en la tabla ventas?,,United Kingdom,1,aplicando rag
 KevinDiaz00,Necesidad 3,rag,9,Muestra el país con el mayor monto vendido acumulado,,United Kingdom,1,aplicando rag
 KevinDiaz00,Necesidad 3,rag,10,¿Cuál es el país que más ingresos aporta en ventas?,,United Kingdom,1,aplicando rag
-KevinDiaz00,Necesidad 3,harness,1,,,,,
-KevinDiaz00,Necesidad 3,harness,2,,,,,
-KevinDiaz00,Necesidad 3,harness,3,,,,,
-KevinDiaz00,Necesidad 3,harness,4,,,,,
-KevinDiaz00,Necesidad 3,harness,5,,,,,
-KevinDiaz00,Necesidad 3,harness,6,,,,,
-KevinDiaz00,Necesidad 3,harness,7,,,,,
-KevinDiaz00,Necesidad 3,harness,8,,,,,
-KevinDiaz00,Necesidad 3,harness,9,,,,,
-KevinDiaz00,Necesidad 3,harness,10,,,,,
+KevinDiaz00,Necesidad 3,harness,1,¿Qué país genera mayores ingresos por ventas?,,United Kingdom,1,aplicando harness
+KevinDiaz00,Necesidad 3,harness,2,¿Cuál es el país con mayor total de ventas en la tabla ventas?,,United Kingdom,1,aplicando harness
+KevinDiaz00,Necesidad 3,harness,3,Muestra el país que acumula más dinero vendido,,United Kingdom,1,aplicando harness
+KevinDiaz00,Necesidad 3,harness,4,¿Qué país tiene la suma más alta de Quantity multiplicado por Price?,,United Kingdom,1,aplicando harness
+KevinDiaz00,Necesidad 3,harness,5,Identifica el país líder en facturación dentro de la base de datos,,United Kingdom,1,aplicando harness
+KevinDiaz00,Necesidad 3,harness,6,¿Cuál es el país con mayor importe total de ventas?,,United Kingdom,1,aplicando harness
+KevinDiaz00,Necesidad 3,harness,7,Dame el país que registra el mayor volumen monetario de ventas,,United Kingdom,1,aplicando harness
+KevinDiaz00,Necesidad 3,harness,8,¿Qué país encabeza los ingresos totales en la tabla ventas?,,United Kingdom,1,aplicando harness
+KevinDiaz00,Necesidad 3,harness,9,Muestra el país con el mayor monto vendido acumulado,,United Kingdom,1,aplicando harness
+KevinDiaz00,Necesidad 3,harness,10,¿Cuál es el país que más ingresos aporta en ventas?,,United Kingdom,1,aplicando harness

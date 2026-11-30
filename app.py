@@ -4,7 +4,7 @@ import time
 import ollama
 import pandas as pd
 from rag import recuperar_contexto_rag
-from sqlalchemy import create_engine
+from sqlalchemy import create_engine, text
 import streamlit as st
 
 # -----------------------------------------------------------------------------
@@ -238,7 +238,7 @@ elif opcion == "6. Asistente de Datos (Chat)":
 - Quantity (Cantidad comprada)
 - InvoiceDate (Fecha y hora de factura, formato 'DD/MM/YY HH:MM')
 - Price (Precio unitario)
-- Customer_ID (ID de cliente)
+- Customer_ID (ID del cliente)
 - Country (País)
         """
 
@@ -304,7 +304,7 @@ SQL: SELECT COUNT(*) AS Total_Devoluciones FROM ventas WHERE Quantity < 0;
                 .strip()
             )
 
-            df_resultado = pd.read_sql(sql_generado, con=engine)
+            df_resultado = pd.read_sql(text(sql_generado), con=engine)
             resultado_obtenido = (
                 str(df_resultado.iloc[0, 0])
                 if not df_resultado.empty
