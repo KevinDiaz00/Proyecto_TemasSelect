@@ -28,16 +28,16 @@ KevinDiaz00,Necesidad 1,few-shot,7,Calcula el valor total vendido multiplicando 
 KevinDiaz00,Necesidad 1,few-shot,8,¿Cuál es la facturación total acumulada en la base de datos?,,9747765.93400317,1,aplicando few-shot
 KevinDiaz00,Necesidad 1,few-shot,9,Obtén la suma de Quantity * Price de todos los registros en ventas,,9747765.93400317,1,aplicando few-shot
 KevinDiaz00,Necesidad 1,few-shot,10,¿Cuánto suman en total las ventas generadas en la tabla ventas?,,9747765.93400317,1,aplicando few-shot
-KevinDiaz00,Necesidad 1,rag,1,,,,,
-KevinDiaz00,Necesidad 1,rag,2,,,,,
-KevinDiaz00,Necesidad 1,rag,3,,,,,
-KevinDiaz00,Necesidad 1,rag,4,,,,,
-KevinDiaz00,Necesidad 1,rag,5,,,,,
-KevinDiaz00,Necesidad 1,rag,6,,,,,
-KevinDiaz00,Necesidad 1,rag,7,,,,,
-KevinDiaz00,Necesidad 1,rag,8,,,,,
-KevinDiaz00,Necesidad 1,rag,9,,,,,
-KevinDiaz00,Necesidad 1,rag,10,,,,,
+KevinDiaz00,Necesidad 1,rag,1,¿Cuál es el total de ventas registradas en la tabla ventas?,,9747765.93400317,1,aplicando rag
+KevinDiaz00,Necesidad 1,rag,2,Calcula la suma total de Quantity multiplicado por Price,,9747765.93400317,1,aplicando rag
+KevinDiaz00,Necesidad 1,rag,3,¿Cuánto dinero se ha vendido en total en toda la base de datos?,,9747765.93400317,1,aplicando rag
+KevinDiaz00,Necesidad 1,rag,4,Dame el importe total de ventas,,9747765.93400317,1,aplicando rag
+KevinDiaz00,Necesidad 1,rag,5,¿Cuál es el ingreso total acumulado en ventas?,,9747765.93400317,1,aplicando rag
+KevinDiaz00,Necesidad 1,rag,6,¿A cuánto asciende el monto total de todas las ventas en la tabla ventas?,,9747765.93400317,1,aplicando rag
+KevinDiaz00,Necesidad 1,rag,7,Calcula el valor total vendido multiplicando Quantity por Price en ventas,,9747765.93400317,1,aplicando rag
+KevinDiaz00,Necesidad 1,rag,8,¿Cuál es la facturación total acumulada en la base de datos?,,9747765.93400317,1,aplicando rag
+KevinDiaz00,Necesidad 1,rag,9,Obtén la suma de Quantity * Price de todos los registros en ventas,,9747765.93400317,1,aplicando rag
+KevinDiaz00,Necesidad 1,rag,10,¿Cuánto suman en total las ventas generadas en la tabla ventas?,,9747765.93400317,1,aplicando rag
 KevinDiaz00,Necesidad 1,harness,1,,,,,
 KevinDiaz00,Necesidad 1,harness,2,,,,,
 KevinDiaz00,Necesidad 1,harness,3,,,,,

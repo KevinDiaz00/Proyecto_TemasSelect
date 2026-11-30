@@ -1,0 +1,38 @@
+[
+  {
+    "id": "esquema_ventas",
+    "texto": "Tabla ventas en MySQL: Invoice (número de factura/ticket), StockCode (código de producto), Description (descripción o nombre del producto), Quantity (cantidad comprada; valores negativos indican devoluciones o cancelaciones), InvoiceDate (fecha y hora en texto formato DD/MM/YY HH:MM), Price (precio unitario), Customer_ID (ID del cliente), Country (país)."
+  },
+  {
+    "id": "reglas_calculo",
+    "texto": "Reglas de cálculo SQL en tabla ventas: el ingreso o venta total es SUM(Quantity * Price). El número de facturas o tickets únicos es COUNT(DISTINCT Invoice). Para convertir o agrupar InvoiceDate usa STR_TO_DATE(InvoiceDate, '%d/%m/%y'). Si combinas SUM, COUNT o AVG con columnas normales, agrega GROUP BY."
+  },
+  {
+    "id": "reglas_devoluciones",
+    "texto": "Devoluciones y fugas en tabla ventas: los registros con Quantity < 0 representan devoluciones, reembolsos o facturas canceladas."
+  },
+  {
+    "id": "ejemplo_ingresos",
+    "texto": "Pregunta: ¿Cuál es el total de ingresos o ventas? SQL: SELECT SUM(Quantity * Price) AS Total_Ventas FROM ventas;"
+  },
+  {
+    "id": "ejemplo_productos",
+    "texto": "Pregunta: ¿Cuáles son los productos más vendidos por cantidad? SQL: SELECT Description, SUM(Quantity) AS Total_Unidades FROM ventas WHERE Description IS NOT NULL GROUP BY Description ORDER BY Total_Unidades DESC LIMIT 10;"
+  },
+  {
+    "id": "ejemplo_paises",
+    "texto": "Pregunta: ¿Cuál es el total de ventas y facturas por país? SQL: SELECT Country, COUNT(DISTINCT Invoice) AS Total_Facturas, SUM(Quantity * Price) AS Total_Ventas FROM ventas GROUP BY Country ORDER BY Total_Ventas DESC;"
+  },
+  {
+    "id": "ejemplo_fechas",
+    "texto": "Pregunta: ¿Cómo van las ventas agrupadas por fecha? SQL: SELECT STR_TO_DATE(InvoiceDate, '%d/%m/%y') AS Fecha, SUM(Quantity * Price) AS Ventas FROM ventas WHERE InvoiceDate IS NOT NULL AND InvoiceDate != '' GROUP BY Fecha ORDER BY Fecha ASC;"
+  },
+  {
+    "id": "ejemplo_clientes",
+    "texto": "Pregunta: ¿Quiénes son los clientes con mayor gasto o compras? SQL: SELECT Customer_ID, COUNT(DISTINCT Invoice) AS Compras_Realizadas, SUM(Quantity * Price) AS Gasto_Total FROM ventas WHERE Customer_ID IS NOT NULL GROUP BY Customer_ID ORDER BY Gasto_Total DESC LIMIT 15;"
+  },
+  {
+    "id": "ejemplo_devoluciones",
+    "texto": "Pregunta: ¿Cuántas devoluciones o registros con cantidad negativa hay? SQL: SELECT COUNT(*) AS Total_Devoluciones FROM ventas WHERE Quantity < 0;"
+  }
+]

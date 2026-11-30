@@ -18,16 +18,16 @@ KevinDiaz00,Necesidad 2,few-shot,7,¿Qué artículo registra la mayor cantidad d
 KevinDiaz00,Necesidad 2,few-shot,8,Identifica el producto líder en unidades vendidas dentro de la base de datos,,WORLD WAR 2 GLIDERS ASSTD DESIGNS,1,aplicando few-shot
 KevinDiaz00,Necesidad 2,few-shot,9,¿Cuál es el artículo con más unidades vendidas en total?,,WORLD WAR 2 GLIDERS ASSTD DESIGNS,1,aplicando few-shot
 KevinDiaz00,Necesidad 2,few-shot,10,Muestra el producto que encabeza las ventas por cantidad de unidades,,WORLD WAR 2 GLIDERS ASSTD DESIGNS,1,aplicando few-shot
-KevinDiaz00,Necesidad 2,rag,1,,,,,
-KevinDiaz00,Necesidad 2,rag,2,,,,,
-KevinDiaz00,Necesidad 2,rag,3,,,,,
-KevinDiaz00,Necesidad 2,rag,4,,,,,
-KevinDiaz00,Necesidad 2,rag,5,,,,,
-KevinDiaz00,Necesidad 2,rag,6,,,,,
-KevinDiaz00,Necesidad 2,rag,7,,,,,
-KevinDiaz00,Necesidad 2,rag,8,,,,,
-KevinDiaz00,Necesidad 2,rag,9,,,,,
-KevinDiaz00,Necesidad 2,rag,10,,,,,
+KevinDiaz00,Necesidad 2,rag,1,¿Qué producto acumuló más unidades vendidas?,,WORLD WAR 2 GLIDERS ASSTD DESIGNS,1,aplicando rag
+KevinDiaz00,Necesidad 2,rag,2,¿Cuál es el producto más vendido por cantidad en la tabla ventas?,,"PAPER CRAFT , LITTLE BIRDIE",1,aplicando rag
+KevinDiaz00,Necesidad 2,rag,3,Muestra el código o descripción del producto con mayor suma de Quantity,,WORLD WAR 2 GLIDERS ASSTD DESIGNS,1,aplicando rag
+KevinDiaz00,Necesidad 2,rag,4,¿Qué artículo tiene el mayor total de unidades compradas?,,WORLD WAR 2 GLIDERS ASSTD DESIGNS,1,aplicando rag
+KevinDiaz00,Necesidad 2,rag,5,¿Cuál es el producto con mayor volumen de unidades vendidas?,,WORLD WAR 2 GLIDERS ASSTD DESIGNS,1,aplicando rag
+KevinDiaz00,Necesidad 2,rag,6,Dame el producto con la suma más alta de Quantity en ventas,,22197,1,aplicando rag
+KevinDiaz00,Necesidad 2,rag,7,¿Qué artículo registra la mayor cantidad de piezas vendidas?,,22197,1,aplicando rag
+KevinDiaz00,Necesidad 2,rag,8,Identifica el producto líder en unidades vendidas dentro de la base de datos,,22197,1,aplicando rag
+KevinDiaz00,Necesidad 2,rag,9,¿Cuál es el artículo con más unidades vendidas en total?,,22197,1,aplicando rag
+KevinDiaz00,Necesidad 2,rag,10,Muestra el producto que encabeza las ventas por cantidad de unidades,,WORLD WAR 2 GLIDERS ASSTD DESIGNS,1,aplicando rag
 KevinDiaz00,Necesidad 2,harness,1,,,,,
 KevinDiaz00,Necesidad 2,harness,2,,,,,
 KevinDiaz00,Necesidad 2,harness,3,,,,,

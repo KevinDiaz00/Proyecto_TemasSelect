@@ -1,8 +1,9 @@
+import json
 import os
+import time
 import ollama
 import pandas as pd
-import json
-import time
+from rag import recuperar_contexto_rag
 from sqlalchemy import create_engine
 import streamlit as st
 
@@ -260,7 +261,15 @@ Pregunta: ¿Cuántas devoluciones o facturas canceladas hay?
 SQL: SELECT COUNT(*) AS Total_Devoluciones FROM ventas WHERE Quantity < 0;
 """
 
-        bloque_ejemplos = ejemplos_few_shot if etapa_sel == "few-shot" else ""
+        contexto_rag = ""
+        if etapa_sel == "rag":
+            contexto_rag = recuperar_contexto_rag(prompt, top_k=3)
+
+        bloque_extra = ""
+        if etapa_sel == "few-shot":
+            bloque_extra = ejemplos_few_shot
+        elif etapa_sel == "rag":
+            bloque_extra = f"\nCONTEXTO RECUPERADO POR RAG:\n{contexto_rag}\n"
 
         prompt_sistema = f"""
         Eres un experto en bases de datos MySQL. 
@@ -272,7 +281,7 @@ SQL: SELECT COUNT(*) AS Total_Devoluciones FROM ventas WHERE Quantity < 0;
 2. La columna 'InvoiceDate' es de tipo VARCHAR con formato 'DD/MM/YY HH:MM'. Si necesitas ordenar o filtrar por fecha, usa STR_TO_DATE(InvoiceDate, '%d/%m/%Y').
 3. Para calcular el total de venta de una línea, multiplica (Quantity * Price).
 4. Si usas funciones de agregación (SUM, COUNT, AVG) junto con columnas no agregadas, SIEMPRE incluye la cláusula GROUP BY correspondiente.
-{bloque_ejemplos}
+{bloque_extra}
         """
 
         inicio_t = time.perf_counter()
@@ -414,6 +423,7 @@ SQL: SELECT COUNT(*) AS Total_Devoluciones FROM ventas WHERE Quantity < 0;
                 "modelo": "llama3",
                 "latencia_ms": latencia_ms,
                 "prompt_usuario": prompt,
+                "contexto_rag": contexto_rag,
                 "respuesta_cruda_ia": respuesta_cruda,
                 "sql_generado": sql_generado,
                 "estado": "error" if hubo_error else "ok",

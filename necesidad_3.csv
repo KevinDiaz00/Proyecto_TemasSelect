@@ -27,16 +27,40 @@ KevinDiaz00,Necesidad 3,few-shot,8,Muestra el país con el mayor monto vendido a
 KevinDiaz00,Necesidad 3,few-shot,9,"¿Cuál es el país que más ingresos aporta en ventas?
 ",,United Kingdom,1,aplicando few-shot
 KevinDiaz00,Necesidad 3,few-shot,10,Muestra el país que acumula más dinero vendido,,United Kingdom,1,aplicando few-shot
-KevinDiaz00,Necesidad 3,rag,1,,,,,
-KevinDiaz00,Necesidad 3,rag,2,,,,,
-KevinDiaz00,Necesidad 3,rag,3,,,,,
-KevinDiaz00,Necesidad 3,rag,4,,,,,
-KevinDiaz00,Necesidad 3,rag,5,,,,,
-KevinDiaz00,Necesidad 3,rag,6,,,,,
-KevinDiaz00,Necesidad 3,rag,7,,,,,
-KevinDiaz00,Necesidad 3,rag,8,,,,,
-KevinDiaz00,Necesidad 3,rag,9,,,,,
-KevinDiaz00,Necesidad 3,rag,10,,,,,
+KevinDiaz00,Necesidad 3,rag,1,¿Qué país genera mayores ingresos por ventas?,,United Kingdom,1,aplicando rag
+KevinDiaz00,Necesidad 3,rag,2,¿Cuál es el país con mayor total de ventas en la tabla ventas?,,United Kingdom,1,aplicando rag
+KevinDiaz00,Necesidad 3,rag,3,Muestra el país que acumula más dinero vendido.,,United Kingdom,1,aplicando rag
+KevinDiaz00,Necesidad 3,rag,4,¿Qué país tiene la suma más alta de Quantity multiplicado por Price?,,United Kingdom,1,aplicando rag
+KevinDiaz00,Necesidad 3,rag,5,Identifica el país líder en facturación dentro de la base de datos,,United Kingdom,1,aplicando rag
+KevinDiaz00,Necesidad 3,rag,6,¿Cuál es el país con mayor importe total de ventas?,,United Kingdom,1,aplicando rag
+KevinDiaz00,Necesidad 3,rag,7,Dame el país que registra el mayor volumen monetario de ventas,,"Execution failed on sql 'Para encontrar el país que registra el mayor volumen monetario de ventas, puedes ejecutar la siguiente consulta SQL:
+
+
+SELECT Country, SUM(Quantity * Price) AS Total_Ventas
+FROM ventas
+WHERE Quantity > 0
+GROUP BY Country
+ORDER BY Total_Ventas DESC
+LIMIT 1;
+
+
+Esta consulta selecciona solo las facturas con cantidad positiva (no hay devoluciones ni reembolsos) y luego agrupa los registros por país. Luego, ordena la lista por el total de ventas en orden descendente y devuelve el país con el mayor volumen monetario de ventas.': (pymysql.err.ProgrammingError) (1064, ""You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'Para encontrar el país que registra el mayor volumen monetario de ventas, puede' at line 1"")
+[SQL: Para encontrar el país que registra el mayor volumen monetario de ventas, puedes ejecutar la siguiente consulta SQL:
+
+
+SELECT Country, SUM(Quantity * Price) AS Total_Ventas
+FROM ventas
+WHERE Quantity > 0
+GROUP BY Country
+ORDER BY Total_Ventas DESC
+LIMIT 1;
+
+
+Esta consulta selecciona solo las facturas con cantidad positiva (no hay devoluciones ni reembolsos) y luego agrupa los registros por país. Luego, ordena la lista por el total de ventas en orden descendente y devuelve el país con el mayor volumen monetario de ventas.]
+(Background on this error at: https://sqlalche.me/e/21/f405)",0,aplicando rag
+KevinDiaz00,Necesidad 3,rag,8,¿Qué país encabeza los ingresos totales en la tabla ventas?,,United Kingdom,1,aplicando rag
+KevinDiaz00,Necesidad 3,rag,9,Muestra el país con el mayor monto vendido acumulado,,United Kingdom,1,aplicando rag
+KevinDiaz00,Necesidad 3,rag,10,¿Cuál es el país que más ingresos aporta en ventas?,,United Kingdom,1,aplicando rag
 KevinDiaz00,Necesidad 3,harness,1,,,,,
 KevinDiaz00,Necesidad 3,harness,2,,,,,
 KevinDiaz00,Necesidad 3,harness,3,,,,,

@@ -366,16 +366,210 @@ GROUP BY
 ORDER BY 
   Mes ASC;]
 (Background on this error at: https://sqlalche.me/e/21/f405)",0,aplicando few-shot
-KevinDiaz00,Necesidad 4,rag,1,,,,,
-KevinDiaz00,Necesidad 4,rag,2,,,,,
-KevinDiaz00,Necesidad 4,rag,3,,,,,
-KevinDiaz00,Necesidad 4,rag,4,,,,,
-KevinDiaz00,Necesidad 4,rag,5,,,,,
-KevinDiaz00,Necesidad 4,rag,6,,,,,
-KevinDiaz00,Necesidad 4,rag,7,,,,,
-KevinDiaz00,Necesidad 4,rag,8,,,,,
-KevinDiaz00,Necesidad 4,rag,9,,,,,
-KevinDiaz00,Necesidad 4,rag,10,,,,,
+KevinDiaz00,Necesidad 4,rag,1,¿Cómo se comportaron las ventas por mes?,,"Execution failed on sql 'SELECT 
+  STR_TO_DATE(SUBSTRING(InvoiceDate, 1, 8), '%d/%m/%Y') AS Fecha_Mes,
+  COUNT(*) AS Total_Ventas,
+  SUM(Quantity * Price) AS Total_Ingresos
+FROM 
+  ventas
+WHERE 
+  InvoiceDate IS NOT NULL
+GROUP BY 
+  Fecha_Mes
+ORDER BY 
+  Fecha_Mes;': (pymysql.err.ProgrammingError) %d format: a real number is required, not dict
+[SQL: SELECT 
+  STR_TO_DATE(SUBSTRING(InvoiceDate, 1, 8), '%d/%m/%Y') AS Fecha_Mes,
+  COUNT(*) AS Total_Ventas,
+  SUM(Quantity * Price) AS Total_Ingresos
+FROM 
+  ventas
+WHERE 
+  InvoiceDate IS NOT NULL
+GROUP BY 
+  Fecha_Mes
+ORDER BY 
+  Fecha_Mes;]
+(Background on this error at: https://sqlalche.me/e/21/f405)",0,aplicando rag
+KevinDiaz00,Necesidad 4,rag,2,Muestra el total de ventas agrupado por mes,,"Execution failed on sql 'SELECT 
+    MONTHNAME(STR_TO_DATE(InvoiceDate, '%d/%m/%Y')) AS Mes,
+    SUM(Quantity * Price) AS Total_Ventas
+FROM 
+    ventas
+GROUP BY 
+    MONTH(STR_TO_DATE(InvoiceDate, '%d/%m/%Y'))
+ORDER BY 
+    Mes;': (pymysql.err.ProgrammingError) %d format: a real number is required, not dict
+[SQL: SELECT 
+    MONTHNAME(STR_TO_DATE(InvoiceDate, '%d/%m/%Y')) AS Mes,
+    SUM(Quantity * Price) AS Total_Ventas
+FROM 
+    ventas
+GROUP BY 
+    MONTH(STR_TO_DATE(InvoiceDate, '%d/%m/%Y'))
+ORDER BY 
+    Mes;]
+(Background on this error at: https://sqlalche.me/e/21/f405)",0,aplicando rag
+KevinDiaz00,Necesidad 4,rag,3,¿Cuánto se vendió en cada mes según la tabla ventas?,,"Execution failed on sql 'SELECT 
+  LEFT(STR_TO_DATE(InvoiceDate, '%d/%m/%Y'), 7) AS Month, 
+  COUNT(*) AS Total_Ventas 
+FROM 
+  ventas 
+GROUP BY 
+  LEFT(STR_TO_DATE(InvoiceDate, '%d/%m/%Y'), 7) 
+ORDER BY 
+  Month;': (pymysql.err.ProgrammingError) %d format: a real number is required, not dict
+[SQL: SELECT 
+  LEFT(STR_TO_DATE(InvoiceDate, '%d/%m/%Y'), 7) AS Month, 
+  COUNT(*) AS Total_Ventas 
+FROM 
+  ventas 
+GROUP BY 
+  LEFT(STR_TO_DATE(InvoiceDate, '%d/%m/%Y'), 7) 
+ORDER BY 
+  Month;]
+(Background on this error at: https://sqlalche.me/e/21/f405)",0,aplicando rag
+KevinDiaz00,Necesidad 4,rag,4,Calcula los ingresos mensuales multiplicando Quantity por Price,,"Execution failed on sql 'SELECT 
+    MONTH(STR_TO_DATE(InvoiceDate, '%d/%m/%Y')) AS Mes,
+    SUM(Quantity * Price) AS Total_Ingresos
+FROM 
+    ventas
+GROUP BY 
+    MONTH(STR_TO_DATE(InvoiceDate, '%d/%m/%Y'));': (pymysql.err.ProgrammingError) %d format: a real number is required, not dict
+[SQL: SELECT 
+    MONTH(STR_TO_DATE(InvoiceDate, '%d/%m/%Y')) AS Mes,
+    SUM(Quantity * Price) AS Total_Ingresos
+FROM 
+    ventas
+GROUP BY 
+    MONTH(STR_TO_DATE(InvoiceDate, '%d/%m/%Y'));]
+(Background on this error at: https://sqlalche.me/e/21/f405)",0,aplicando rag
+KevinDiaz00,Necesidad 4,rag,5,Dame el desglose de ventas totales por mes y año,,"Execution failed on sql 'SELECT 
+  YEAR(STR_TO_DATE(InvoiceDate, '%d/%m/%Y')) AS Year,
+  MONTH(STR_TO_DATE(InvoiceDate, '%d/%m/%Y')) AS Month,
+  SUM(Quantity * Price) AS Total_Ventas
+FROM 
+  ventas
+GROUP BY 
+  Year, Month
+ORDER BY 
+  Year, Month;': (pymysql.err.ProgrammingError) %d format: a real number is required, not dict
+[SQL: SELECT 
+  YEAR(STR_TO_DATE(InvoiceDate, '%d/%m/%Y')) AS Year,
+  MONTH(STR_TO_DATE(InvoiceDate, '%d/%m/%Y')) AS Month,
+  SUM(Quantity * Price) AS Total_Ventas
+FROM 
+  ventas
+GROUP BY 
+  Year, Month
+ORDER BY 
+  Year, Month;]
+(Background on this error at: https://sqlalche.me/e/21/f405)",0,aplicando rag
+KevinDiaz00,Necesidad 4,rag,6,¿Cuál es el total vendido por cada mes registrado en ventas?,,"Execution failed on sql 'SELECT 
+  MONTHNAME(STR_TO_DATE(InvoiceDate, '%d/%m/%Y')) AS Mes,
+  SUM(Quantity * Price) AS Total_Vendido
+FROM 
+  ventas
+GROUP BY 
+  MONTH(STR_TO_DATE(InvoiceDate, '%d/%m/%Y'))': (pymysql.err.ProgrammingError) %d format: a real number is required, not dict
+[SQL: SELECT 
+  MONTHNAME(STR_TO_DATE(InvoiceDate, '%d/%m/%Y')) AS Mes,
+  SUM(Quantity * Price) AS Total_Vendido
+FROM 
+  ventas
+GROUP BY 
+  MONTH(STR_TO_DATE(InvoiceDate, '%d/%m/%Y'))]
+(Background on this error at: https://sqlalche.me/e/21/f405)",0,aplicando rag
+KevinDiaz00,Necesidad 4,rag,7,Genera un resumen mensual de ventas en la base de datos,,"Execution failed on sql 'SELECT 
+  STR_TO_DATE(InvoiceDate, '%d/%m/%Y') AS Fecha,
+  MONTH(STR_TO_DATE(InvoiceDate, '%d/%m/%Y')) AS Mes,
+  SUM(Quantity * Price) AS Ventas,
+  COUNT(DISTINCT Invoice) AS Total_Facturas
+FROM 
+  ventas
+WHERE 
+  InvoiceDate IS NOT NULL
+  AND InvoiceDate != ''
+GROUP BY 
+  Fecha, Mes
+ORDER BY 
+  Fecha ASC;': (pymysql.err.ProgrammingError) %d format: a real number is required, not dict
+[SQL: SELECT 
+  STR_TO_DATE(InvoiceDate, '%d/%m/%Y') AS Fecha,
+  MONTH(STR_TO_DATE(InvoiceDate, '%d/%m/%Y')) AS Mes,
+  SUM(Quantity * Price) AS Ventas,
+  COUNT(DISTINCT Invoice) AS Total_Facturas
+FROM 
+  ventas
+WHERE 
+  InvoiceDate IS NOT NULL
+  AND InvoiceDate != ''
+GROUP BY 
+  Fecha, Mes
+ORDER BY 
+  Fecha ASC;]
+(Background on this error at: https://sqlalche.me/e/21/f405)",0,aplicando rag
+KevinDiaz00,Necesidad 4,rag,8,¿Qué monto de ventas se registró en cada mes?,,"Execution failed on sql 'SELECT 
+    MONTHNAME(INVDATE) AS Mes,
+    SUM(Quantity * Price) AS Total_Ventas
+FROM 
+    (
+        SELECT 
+            STR_TO_DATE(InvoiceDate, '%d/%m/%Y') AS INVDATE,
+            Quantity * Price AS Total_Venta
+        FROM 
+            ventas
+    ) AS Ventas
+GROUP BY 
+    MONTH(STR_TO_DATE(InvoiceDate, '%d/%m/%Y'))
+ORDER BY 
+    Mes;': (pymysql.err.ProgrammingError) %d format: a real number is required, not dict
+[SQL: SELECT 
+    MONTHNAME(INVDATE) AS Mes,
+    SUM(Quantity * Price) AS Total_Ventas
+FROM 
+    (
+        SELECT 
+            STR_TO_DATE(InvoiceDate, '%d/%m/%Y') AS INVDATE,
+            Quantity * Price AS Total_Venta
+        FROM 
+            ventas
+    ) AS Ventas
+GROUP BY 
+    MONTH(STR_TO_DATE(InvoiceDate, '%d/%m/%Y'))
+ORDER BY 
+    Mes;]
+(Background on this error at: https://sqlalche.me/e/21/f405)",0,aplicando rag
+KevinDiaz00,Necesidad 4,rag,9,Muestra la suma de Quantity * Price por mes,,"Execution failed on sql 'SELECT 
+  MONTHNAME(Str_To_Date(InvoiceDate, '%d/%m/%Y')) AS Mes,
+  SUM(Quantity * Price) AS Total_Ventas
+FROM 
+  ventas
+GROUP BY 
+  MONTH(STR_TO_DATE(InvoiceDate, '%d/%m/%Y'))': (pymysql.err.ProgrammingError) %d format: a real number is required, not dict
+[SQL: SELECT 
+  MONTHNAME(Str_To_Date(InvoiceDate, '%d/%m/%Y')) AS Mes,
+  SUM(Quantity * Price) AS Total_Ventas
+FROM 
+  ventas
+GROUP BY 
+  MONTH(STR_TO_DATE(InvoiceDate, '%d/%m/%Y'))]
+(Background on this error at: https://sqlalche.me/e/21/f405)",0,aplicando rag
+KevinDiaz00,Necesidad 4,rag,10,Obtén las ventas acumuladas por mes en la tabla ventas,,"Execution failed on sql 'SELECT 
+    MONTHNAME(STR_TO_DATE(InvoiceDate, '%d/%m/%Y')) AS Mes,
+    SUM(Quantity * Price) AS Ventas_Acumuladas
+FROM 
+    ventas
+GROUP BY 
+    MONTH(STR_TO_DATE(InvoiceDate, '%d/%m/%Y'))': (pymysql.err.ProgrammingError) %d format: a real number is required, not dict
+[SQL: SELECT 
+    MONTHNAME(STR_TO_DATE(InvoiceDate, '%d/%m/%Y')) AS Mes,
+    SUM(Quantity * Price) AS Ventas_Acumuladas
+FROM 
+    ventas
+GROUP BY 
+    MONTH(STR_TO_DATE(InvoiceDate, '%d/%m/%Y'))]
+(Background on this error at: https://sqlalche.me/e/21/f405)",0,aplicando rag
 KevinDiaz00,Necesidad 4,harness,1,,,,,
 KevinDiaz00,Necesidad 4,harness,2,,,,,
 KevinDiaz00,Necesidad 4,harness,3,,,,,
