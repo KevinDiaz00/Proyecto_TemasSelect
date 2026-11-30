@@ -3,7 +3,7 @@ from sqlalchemy import create_engine
 
 # 1. Conexión a tu base de datos local 'supermarket'
 engine = create_engine(
-    'mysql+pymysql://root:TU_CONTRASEÑA@localhost:3306/supermarket'
+    'mysql+pymysql://root:TU _CONTRASEÑA@localhost:3306/supermarket'
 )
 
 print('Leyendo el archivo CSV de forma optimizada...')
